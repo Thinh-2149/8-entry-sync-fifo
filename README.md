@@ -1,6 +1,6 @@
-# 8-Entry Synchronous FIFO in SystemVerilog
+# 8-Entry Synchronous FIFO
 
-[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/systemverilog-synchronous-fifo/)
+[Open the interactive lab on GitHub Pages](https://thinh-2149.github.io/8-entry-sync-fifo/)
 
 Push and pop bytes on a shared rising clock edge. Watch the oldest entry leave first.
 
